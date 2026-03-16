@@ -1,0 +1,14 @@
+C:\Users\user\source\repos\Switch case, While, Do-While\Switch case, While, Do-While\bin\Debug\net10.0\Switch case, While, Do-While.exe
+C:\Users\user\source\repos\Switch case, While, Do-While\Switch case, While, Do-While\bin\Debug\net10.0\Switch case, While, Do-While.deps.json
+C:\Users\user\source\repos\Switch case, While, Do-While\Switch case, While, Do-While\bin\Debug\net10.0\Switch case, While, Do-While.runtimeconfig.json
+C:\Users\user\source\repos\Switch case, While, Do-While\Switch case, While, Do-While\bin\Debug\net10.0\Switch case, While, Do-While.dll
+C:\Users\user\source\repos\Switch case, While, Do-While\Switch case, While, Do-While\bin\Debug\net10.0\Switch case, While, Do-While.pdb
+C:\Users\user\source\repos\Switch case, While, Do-While\Switch case, While, Do-While\obj\Debug\net10.0\Switch case, While, Do-While.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\Switch case, While, Do-While\Switch case, While, Do-While\obj\Debug\net10.0\Switch case, While, Do-While.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\Switch case, While, Do-While\Switch case, While, Do-While\obj\Debug\net10.0\Switch case, While, Do-While.AssemblyInfo.cs
+C:\Users\user\source\repos\Switch case, While, Do-While\Switch case, While, Do-While\obj\Debug\net10.0\Switch case, While, Do-While.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Switch case, While, Do-While\Switch case, While, Do-While\obj\Debug\net10.0\Switch case, While, Do-While.dll
+C:\Users\user\source\repos\Switch case, While, Do-While\Switch case, While, Do-While\obj\Debug\net10.0\refint\Switch case, While, Do-While.dll
+C:\Users\user\source\repos\Switch case, While, Do-While\Switch case, While, Do-While\obj\Debug\net10.0\Switch case, While, Do-While.pdb
+C:\Users\user\source\repos\Switch case, While, Do-While\Switch case, While, Do-While\obj\Debug\net10.0\Switch case, While, Do-While.genruntimeconfig.cache
+C:\Users\user\source\repos\Switch case, While, Do-While\Switch case, While, Do-While\obj\Debug\net10.0\ref\Switch case, While, Do-While.dll
